@@ -1,0 +1,22 @@
+{
+  "source": "framework/schemas/gutbrainie2026.json (the old gbre schema card): predicate definitions written for the old framework from the annotation guidelines and Train Gold usage, without looking at dev. Entity definitions are not repeated here: specs/gutbrainie.json already carries the official ones.",
+  "relations": {
+    "administered": "The head substance (chemical, dietary supplement, drug or food) is given to, or taken by, the tail human or animal, including as a study treatment or diet.",
+    "affect": "The head DDF acts on the tail DDF: it causes, contributes to, worsens, or is otherwise related to it.",
+    "change abundance": "The head DDF goes with a change in the abundance or composition of the tail bacteria or microbiome (higher, lower or altered in the condition). The label does not say which way the change goes.",
+    "change effect": "The head drug has an effect on the tail DDF: it treats, relieves, prevents, worsens or induces it.",
+    "change expression": "The head (bacteria, microbiome, chemical, dietary supplement, drug or food) changes the expression or level of the tail gene or its product, up or down.",
+    "compared to": "The head microbiome is compared with the tail microbiome: the text reports a similarity, difference or overlap between two microbial communities.",
+    "impact": "The head substance (chemical, dietary supplement, drug or food) changes the abundance of the tail bacteria, or the composition, diversity or function of the tail microbiome.",
+    "influence": "The head (bacteria, chemical, dietary supplement or food) has an effect on, or plays a role in, the tail DDF: it may cause, worsen, relieve or prevent it, or be reported as associated with it.",
+    "interact": "A general relation from the head to the tail (bacteria to bacteria, chemical or drug; chemical to chemical; DDF to chemical; drug to chemical or drug): the head changes the level or activity of the tail, binds or blocks it, produces it or is derived from it, or the two are reported as associated. For a DDF head, the chemical is altered in the condition or is a marker or feature of it.",
+    "is a": "The head DDF is a kind, subtype or instance of the tail DDF.",
+    "is linked to": "The head microbiome is associated with the tail DDF: it is altered in the condition or plays a role in it.",
+    "located in": "The head is found in the tail: a chemical, bacteria or microbiome is present or measured in an anatomical location or in a human or animal; an anatomical location belongs to a human or animal.",
+    "part of": "The head is a component or member of the tail: a bacterial taxon belongs to a microbiome; a chemical is a constituent of, is contained in, or belongs to the class named by the tail chemical.",
+    "produced by": "The head chemical is produced by, or derived from, the tail microbiome.",
+    "strike": "The head DDF occurs in or affects the tail anatomical location.",
+    "target": "The head DDF is present in, or studied in, the tail human or animal, for example a patient group or a disease model.",
+    "used by": "The tail biomedical technique (an assay, test, measurement or procedure) is applied to the head human, animal or microbiome."
+  }
+}

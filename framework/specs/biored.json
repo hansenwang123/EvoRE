@@ -1,0 +1,81 @@
+{
+  "name": "BioRED",
+  "task": "extract",
+  "unit": "abstract",
+  "about": "Titles and abstracts of PubMed articles, annotated with relations between genes, diseases, chemicals, variants, species and cell lines.",
+  "source": "Labels as they appear in the released files. Relations are annotated between concepts without a direction, so every relation type is treated as holding in both directions. No type constraints are given here: any two entity types may be related.",
+  "entity_types": [
+    {
+      "label": "GeneOrGeneProduct"
+    },
+    {
+      "label": "DiseaseOrPhenotypicFeature"
+    },
+    {
+      "label": "ChemicalEntity"
+    },
+    {
+      "label": "OrganismTaxon"
+    },
+    {
+      "label": "SequenceVariant"
+    },
+    {
+      "label": "CellLine"
+    }
+  ],
+  "relations": [
+    {
+      "label": "Association",
+      "symmetric": true
+    },
+    {
+      "label": "Positive_Correlation",
+      "symmetric": true
+    },
+    {
+      "label": "Negative_Correlation",
+      "symmetric": true
+    },
+    {
+      "label": "Bind",
+      "symmetric": true
+    },
+    {
+      "label": "Cotreatment",
+      "symmetric": true
+    },
+    {
+      "label": "Comparison",
+      "symmetric": true
+    },
+    {
+      "label": "Drug_Interaction",
+      "symmetric": true
+    },
+    {
+      "label": "Conversion",
+      "symmetric": true
+    }
+  ],
+  "combinations": [
+    {
+      "head": [
+        "*"
+      ],
+      "tail": [
+        "*"
+      ],
+      "relations": [
+        "Association",
+        "Positive_Correlation",
+        "Negative_Correlation",
+        "Bind",
+        "Cotreatment",
+        "Comparison",
+        "Drug_Interaction",
+        "Conversion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Local credentials and model responses
+.env
+.env.*
+.cache/
+.claude/
+.codex/
+results/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,98 @@
+{
+  "name": "MicrobioRel-cur",
+  "task": "classify",
+  "unit": "paragraph",
+  "about": "Paragraphs from articles on the human microbiome.",
+  "source": "Labels as they appear in the released files, most frequent first; the dataset gives no definitions here.",
+  "entity_types": [
+    {
+      "label": "Disease"
+    },
+    {
+      "label": "Species"
+    },
+    {
+      "label": "Chemical"
+    },
+    {
+      "label": "Cellline"
+    },
+    {
+      "label": "Gene"
+    },
+    {
+      "label": "Mutation"
+    }
+  ],
+  "relations": [
+    {
+      "label": "None"
+    },
+    {
+      "label": "affects"
+    },
+    {
+      "label": "Associated_with"
+    },
+    {
+      "label": "part_of"
+    },
+    {
+      "label": "increase"
+    },
+    {
+      "label": "Location_of"
+    },
+    {
+      "label": "causes"
+    },
+    {
+      "label": "decrease"
+    },
+    {
+      "label": "start"
+    },
+    {
+      "label": "experiences"
+    },
+    {
+      "label": "improve"
+    },
+    {
+      "label": "Interacts_with"
+    },
+    {
+      "label": "possible"
+    },
+    {
+      "label": "worsen"
+    },
+    {
+      "label": "prevents"
+    },
+    {
+      "label": "Marker/Mechanism"
+    },
+    {
+      "label": "Physically_related_to"
+    },
+    {
+      "label": "Negative_correlation"
+    },
+    {
+      "label": "treats"
+    },
+    {
+      "label": "complicates"
+    },
+    {
+      "label": "presence"
+    },
+    {
+      "label": "stop"
+    },
+    {
+      "label": "reveals"
+    }
+  ]
+}

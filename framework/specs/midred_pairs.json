@@ -1,0 +1,32 @@
+{
+  "name": "MiDRED (annotated pairs)",
+  "task": "classify",
+  "unit": "sentence",
+  "about": "Single sentences from PubMed abstracts that mention bacteria and diseases.",
+  "source": "The form the MiDRED paper evaluates: only the entity pairs the annotators labelled, with the four labels as they appear in the released files; the dataset gives no definitions here.",
+  "negative_labels": [
+    "no relation"
+  ],
+  "entity_types": [
+    {
+      "label": "Bacteria"
+    },
+    {
+      "label": "Disease"
+    }
+  ],
+  "relations": [
+    {
+      "label": "connecting"
+    },
+    {
+      "label": "pathogen"
+    },
+    {
+      "label": "contrasting"
+    },
+    {
+      "label": "no relation"
+    }
+  ]
+}

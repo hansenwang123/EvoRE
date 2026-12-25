@@ -1,0 +1,420 @@
+{
+  "name": "GutBrainIE 2026",
+  "task": "extract",
+  "unit": "abstract",
+  "about": "Titles and abstracts of PubMed articles on the gut-brain axis.",
+  "source": "Entity types with their definitions and the table of permitted combinations: GutBrainIE 2026 Annotation Guidelines. The relation types have no official definitions, so none are given.",
+  "entity_types": [
+    {
+      "label": "anatomical location",
+      "definition": "Named locations of or within the body. Mentions of '... axis' (e.g. 'gut-brain axis') and '... system' (e.g. 'immune system') are not anatomical locations."
+    },
+    {
+      "label": "animal",
+      "definition": "A non-human living organism capable of voluntary movement. Humans are annotated separately as 'human'. Mentions of '... model' (e.g. 'rodent model') are not animals."
+    },
+    {
+      "label": "bacteria",
+      "definition": "Unicellular prokaryotic microorganisms (the domain Bacteria), at any taxonomic rank."
+    },
+    {
+      "label": "biomedical technique",
+      "definition": "Research techniques applying biological and physiological principles to clinical medicine, including assays (planned processes that produce information about a material by examining it). Generic 'microbiota analysis' is not a biomedical technique."
+    },
+    {
+      "label": "chemical",
+      "definition": "A chemical substance: a portion of matter of constant composition, composed of molecular entities of the same type or of different types."
+    },
+    {
+      "label": "DDF",
+      "definition": "Disease, disorder, or finding: a condition relevant to human neoplasms and non-neoplastic disorders, including observations, test results, history and other concepts relevant to characterising human pathologic conditions."
+    },
+    {
+      "label": "dietary supplement",
+      "definition": "Products in capsule, tablet or liquid form that provide dietary ingredients and are taken by mouth to increase the intake of nutrients (macronutrients, vitamins, minerals, phytochemicals, probiotics and similar). Distinct from 'food'."
+    },
+    {
+      "label": "drug",
+      "definition": "Any substance which, when absorbed into a living organism, may modify one or more of its functions; generally a substance taken for a therapeutic purpose, also abused substances."
+    },
+    {
+      "label": "food",
+      "definition": "Solid, semi-solid and liquid substances consumed by humans and animals. Dietary supplements are annotated separately."
+    },
+    {
+      "label": "gene",
+      "definition": "A functional unit of heredity occupying a specific position on a chromosome and serving as the template for a product that contributes to a phenotype or biological function."
+    },
+    {
+      "label": "human",
+      "definition": "Members of the species Homo sapiens, including any mention of people (patients, cohorts, clinicians), even if not directly informative about biomedical processes."
+    },
+    {
+      "label": "microbiome",
+      "definition": "The entire habitat: the microorganisms (bacteria, archaea, eukaryotes, viruses), their genomes and the surrounding environmental conditions."
+    },
+    {
+      "label": "statistical technique",
+      "definition": "A method of analysing or representing statistical data; a procedure for calculating a statistic. Study designs such as 'randomized controlled trial' are too generic."
+    }
+  ],
+  "relations": [
+    {
+      "label": "administered"
+    },
+    {
+      "label": "affect"
+    },
+    {
+      "label": "change abundance"
+    },
+    {
+      "label": "change effect"
+    },
+    {
+      "label": "change expression"
+    },
+    {
+      "label": "compared to"
+    },
+    {
+      "label": "impact"
+    },
+    {
+      "label": "influence"
+    },
+    {
+      "label": "interact"
+    },
+    {
+      "label": "is a"
+    },
+    {
+      "label": "is linked to"
+    },
+    {
+      "label": "located in"
+    },
+    {
+      "label": "part of"
+    },
+    {
+      "label": "produced by"
+    },
+    {
+      "label": "strike"
+    },
+    {
+      "label": "target"
+    },
+    {
+      "label": "used by"
+    }
+  ],
+  "combinations": [
+    {
+      "head": [
+        "anatomical location"
+      ],
+      "tail": [
+        "human",
+        "animal"
+      ],
+      "relations": [
+        "located in"
+      ]
+    },
+    {
+      "head": [
+        "bacteria"
+      ],
+      "tail": [
+        "bacteria",
+        "chemical",
+        "drug"
+      ],
+      "relations": [
+        "interact"
+      ]
+    },
+    {
+      "head": [
+        "bacteria"
+      ],
+      "tail": [
+        "DDF"
+      ],
+      "relations": [
+        "influence"
+      ]
+    },
+    {
+      "head": [
+        "bacteria"
+      ],
+      "tail": [
+        "gene"
+      ],
+      "relations": [
+        "change expression"
+      ]
+    },
+    {
+      "head": [
+        "bacteria"
+      ],
+      "tail": [
+        "human",
+        "animal"
+      ],
+      "relations": [
+        "located in"
+      ]
+    },
+    {
+      "head": [
+        "bacteria"
+      ],
+      "tail": [
+        "microbiome"
+      ],
+      "relations": [
+        "part of"
+      ]
+    },
+    {
+      "head": [
+        "chemical"
+      ],
+      "tail": [
+        "anatomical location",
+        "human",
+        "animal"
+      ],
+      "relations": [
+        "located in"
+      ]
+    },
+    {
+      "head": [
+        "chemical"
+      ],
+      "tail": [
+        "chemical"
+      ],
+      "relations": [
+        "interact",
+        "part of"
+      ]
+    },
+    {
+      "head": [
+        "chemical"
+      ],
+      "tail": [
+        "microbiome"
+      ],
+      "relations": [
+        "impact",
+        "produced by"
+      ]
+    },
+    {
+      "head": [
+        "chemical",
+        "dietary supplement",
+        "drug",
+        "food"
+      ],
+      "tail": [
+        "bacteria",
+        "microbiome"
+      ],
+      "relations": [
+        "impact"
+      ]
+    },
+    {
+      "head": [
+        "chemical",
+        "dietary supplement",
+        "food"
+      ],
+      "tail": [
+        "DDF"
+      ],
+      "relations": [
+        "influence"
+      ]
+    },
+    {
+      "head": [
+        "chemical",
+        "dietary supplement",
+        "drug",
+        "food"
+      ],
+      "tail": [
+        "gene"
+      ],
+      "relations": [
+        "change expression"
+      ]
+    },
+    {
+      "head": [
+        "chemical",
+        "dietary supplement",
+        "drug",
+        "food"
+      ],
+      "tail": [
+        "human",
+        "animal"
+      ],
+      "relations": [
+        "administered"
+      ]
+    },
+    {
+      "head": [
+        "DDF"
+      ],
+      "tail": [
+        "anatomical location"
+      ],
+      "relations": [
+        "strike"
+      ]
+    },
+    {
+      "head": [
+        "DDF"
+      ],
+      "tail": [
+        "bacteria",
+        "microbiome"
+      ],
+      "relations": [
+        "change abundance"
+      ]
+    },
+    {
+      "head": [
+        "DDF"
+      ],
+      "tail": [
+        "chemical"
+      ],
+      "relations": [
+        "interact"
+      ]
+    },
+    {
+      "head": [
+        "DDF"
+      ],
+      "tail": [
+        "DDF"
+      ],
+      "relations": [
+        "affect",
+        "is a"
+      ]
+    },
+    {
+      "head": [
+        "DDF"
+      ],
+      "tail": [
+        "human",
+        "animal"
+      ],
+      "relations": [
+        "target"
+      ]
+    },
+    {
+      "head": [
+        "drug"
+      ],
+      "tail": [
+        "chemical",
+        "drug"
+      ],
+      "relations": [
+        "interact"
+      ]
+    },
+    {
+      "head": [
+        "drug"
+      ],
+      "tail": [
+        "DDF"
+      ],
+      "relations": [
+        "change effect"
+      ]
+    },
+    {
+      "head": [
+        "human",
+        "animal",
+        "microbiome"
+      ],
+      "tail": [
+        "biomedical technique"
+      ],
+      "relations": [
+        "used by"
+      ]
+    },
+    {
+      "head": [
+        "microbiome"
+      ],
+      "tail": [
+        "anatomical location",
+        "human",
+        "animal"
+      ],
+      "relations": [
+        "located in"
+      ]
+    },
+    {
+      "head": [
+        "microbiome"
+      ],
+      "tail": [
+        "gene"
+      ],
+      "relations": [
+        "change expression"
+      ]
+    },
+    {
+      "head": [
+        "microbiome"
+      ],
+      "tail": [
+        "DDF"
+      ],
+      "relations": [
+        "is linked to"
+      ]
+    },
+    {
+      "head": [
+        "microbiome"
+      ],
+      "tail": [
+        "microbiome"
+      ],
+      "relations": [
+        "compared to"
+      ]
+    }
+  ]
+}

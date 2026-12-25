@@ -1,0 +1,41 @@
+{
+  "name": "MiDRED",
+  "task": "extract",
+  "unit": "sentence",
+  "about": "Single sentences from PubMed abstracts that mention bacteria and diseases.",
+  "source": "Labels as they appear in the released files. The label \"no relation\" and pairs without a label both count as no relation.",
+  "entity_types": [
+    {
+      "label": "Bacteria"
+    },
+    {
+      "label": "Disease"
+    }
+  ],
+  "relations": [
+    {
+      "label": "pathogen"
+    },
+    {
+      "label": "connecting"
+    },
+    {
+      "label": "contrasting"
+    }
+  ],
+  "combinations": [
+    {
+      "head": [
+        "Bacteria"
+      ],
+      "tail": [
+        "Disease"
+      ],
+      "relations": [
+        "pathogen",
+        "connecting",
+        "contrasting"
+      ]
+    }
+  ]
+}

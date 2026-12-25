@@ -1,0 +1,65 @@
+{
+  "name": "RECoDe",
+  "task": "classify",
+  "unit": "sentence",
+  "about": "Single sentences from full-text articles on diet, non-communicable diseases and biomarkers.",
+  "source": "Labels as they appear in the released files, most frequent first; the dataset gives no definitions here.",
+  "entity_types": [
+    {
+      "label": "diseasePhenotype"
+    },
+    {
+      "label": "foodRelated"
+    },
+    {
+      "label": "metabolites"
+    },
+    {
+      "label": "microbiome"
+    },
+    {
+      "label": "dietMethod"
+    },
+    {
+      "label": "proteinEnzyme"
+    },
+    {
+      "label": "geneSNP"
+    },
+    {
+      "label": "unsureCoDiet"
+    }
+  ],
+  "relations": [
+    {
+      "label": "association"
+    },
+    {
+      "label": "consists"
+    },
+    {
+      "label": "causalEffect"
+    },
+    {
+      "label": "decreaseAssociation"
+    },
+    {
+      "label": "increaseAssociation"
+    },
+    {
+      "label": "Unrelated"
+    },
+    {
+      "label": "NoAssociation"
+    },
+    {
+      "label": "positiveCorrelation"
+    },
+    {
+      "label": "negativeCorrelation"
+    },
+    {
+      "label": "substitution"
+    }
+  ]
+}

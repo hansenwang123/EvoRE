@@ -1,0 +1,128 @@
+{
+  "name": "DiMB-RE",
+  "task": "extract",
+  "unit": "abstract",
+  "about": "Abstracts of articles on diet and the microbiome.",
+  "source": "Relation definitions: the guideline text of the authors' own prompt (DiMB-RE repository, PURE/icl/prompts). The entity types have no definitions here (the official ones were not available). The guideline states no type constraints.",
+  "entity_types": [
+    {
+      "label": "Food"
+    },
+    {
+      "label": "Nutrient"
+    },
+    {
+      "label": "DietPattern"
+    },
+    {
+      "label": "Microorganism"
+    },
+    {
+      "label": "DiversityMetric"
+    },
+    {
+      "label": "Metabolite"
+    },
+    {
+      "label": "Physiology"
+    },
+    {
+      "label": "Disease"
+    },
+    {
+      "label": "Measurement"
+    },
+    {
+      "label": "Chemical"
+    },
+    {
+      "label": "Enzyme"
+    },
+    {
+      "label": "Gene"
+    }
+  ],
+  "relations": [
+    {
+      "label": "INCREASES",
+      "definition": "The head makes the tail greater in size, amount, intensity or degree. The direction is explicit: head acts, tail increases."
+    },
+    {
+      "label": "DECREASES",
+      "definition": "The head makes the tail smaller in size, amount, intensity or degree."
+    },
+    {
+      "label": "AFFECTS",
+      "definition": "The head produces a direct effect on the tail; the nature of the effect is not explicit."
+    },
+    {
+      "label": "IMPROVES",
+      "definition": "The head enhances the quality, condition or physiological process named by the tail."
+    },
+    {
+      "label": "WORSENS",
+      "definition": "The head diminishes the quality, condition or physiological process named by the tail."
+    },
+    {
+      "label": "CAUSES",
+      "definition": "The head brings about the condition or effect named by the tail. Implied is that the head, for example a substance or an organism, has brought about the effect."
+    },
+    {
+      "label": "PREVENTS",
+      "definition": "The head stops, hinders or eliminates the action or condition named by the tail."
+    },
+    {
+      "label": "PREDISPOSES",
+      "definition": "The head puts at risk for the disorder or condition named by the tail: a susceptibility or tendency toward a specific state or response."
+    },
+    {
+      "label": "INTERACTS_WITH",
+      "definition": "The two entities act, function or operate together. The direction of the interaction may not be explicit.",
+      "symmetric": true
+    },
+    {
+      "label": "ASSOCIATED_WITH",
+      "definition": "An unspecified relationship between the two entities, a correlation, etc.",
+      "symmetric": true
+    },
+    {
+      "label": "POS_ASSOCIATED_WITH",
+      "definition": "Positive correlation between the two entities. Unlike AFFECTS, the relationship is not direct.",
+      "symmetric": true
+    },
+    {
+      "label": "NEG_ASSOCIATED_WITH",
+      "definition": "Negative correlation between the two entities.",
+      "symmetric": true
+    },
+    {
+      "label": "HAS_COMPONENT",
+      "definition": "The tail is a constituent part of the head. For example, Food entities can have Nutrients and Chemicals as components."
+    }
+  ],
+  "combinations": [
+    {
+      "head": [
+        "*"
+      ],
+      "tail": [
+        "*"
+      ],
+      "relations": [
+        "INCREASES",
+        "DECREASES",
+        "AFFECTS",
+        "IMPROVES",
+        "WORSENS",
+        "CAUSES",
+        "PREVENTS",
+        "PREDISPOSES",
+        "INTERACTS_WITH",
+        "ASSOCIATED_WITH",
+        "POS_ASSOCIATED_WITH",
+        "NEG_ASSOCIATED_WITH",
+        "HAS_COMPONENT"
+      ]
+    }
+  ]
+}
